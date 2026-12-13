@@ -1,0 +1,5 @@
+potato-annotation
+krippendorff
+numpy
+# optional, for the API route in 03_llm_labels.py:
+# anthropic

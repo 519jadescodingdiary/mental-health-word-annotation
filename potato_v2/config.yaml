@@ -1,0 +1,34 @@
+port: 8002
+annotation_task_name: How is the mental-health word used? (codebook v2)
+task_dir: .
+output_annotation_dir: annotation_output/
+export_annotation_format: tsv
+annotation_codebook_url: ''
+data_files:
+- data/items.jsonl
+item_properties:
+  id_key: id
+  text_key: text
+user_config:
+  allow_all_users: true
+  users: []
+require_password: false
+alert_time_each_instance: 10000000
+annotation_schemes:
+- annotation_type: radio
+  name: sense
+  description: "Codebook v2. People panic = EVERYDAY; an organisation or market panics = NONEMOTIONAL. 'Anxious to': swap in 'keen to'; same meaning and no worry = NONEMOTIONAL, worry or danger shown = EVERYDAY. CLINICAL only with a named condition, patient, symptom report or a study measuring the state."
+  labels:
+  - CLINICAL
+  - EVERYDAY
+  - NONEMOTIONAL
+  - UNCLEAR
+  sequential_key_binding: true
+- annotation_type: radio
+  name: confidence
+  description: "How sure are you? 1 = guess, 2 = fairly sure, 3 = certain"
+  labels:
+  - "1"
+  - "2"
+  - "3"
+site_dir: default

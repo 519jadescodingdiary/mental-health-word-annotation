@@ -1,0 +1,8 @@
+raw/
+**/annotation_output/
+**/project.sqlite*
+**/layouts/
+prompt*.txt
+__pycache__/
+.DS_Store
+*.zip
